@@ -1,0 +1,6 @@
+{
+  "name": "Babu Collection",
+  "description": "Babu Collection - Professional E-Commerce Website with hidden Admin Panel & Real-time Analytics Tracker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
